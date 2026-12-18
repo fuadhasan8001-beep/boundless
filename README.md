@@ -10,7 +10,7 @@ Buka `index.html` di peramban, atau sajikan folder ini dengan server web statis.
 python3 -m http.server 8000
 ```
 
-Lalu buka <http://localhost:8000>. Tata letak dan fon menggunakan CDN Tailwind CSS dan Google Fonts, sehingga penyempurnaan visual tersebut memerlukan koneksi internet. HTML tetap dapat dibuka tanpa koneksi, dengan gaya yang lebih sederhana jika CDN tidak tersedia.
+Lalu buka <http://localhost:8000>. Halaman utama memakai CSS tertanam tanpa CDN Tailwind, sehingga tetap tampil rapi secara lokal. Fon menggunakan Google Fonts dan logo proyek KOMPAN masih dimuat dari situsnya, jadi koneksi internet diperlukan untuk fon dan logo tersebut.
 
 ## Struktur
 
